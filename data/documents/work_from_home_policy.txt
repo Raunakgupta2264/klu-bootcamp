@@ -1,0 +1,36 @@
+TECHCORP — WORK FROM HOME (WFH) POLICY
+========================================
+
+1. ELIGIBILITY
+   • All confirmed employees who have completed 6 months of service.
+   • Interns and probationary employees require manager approval.
+
+2. WFH ALLOWANCE
+   • Up to 8 WFH days per month for eligible employees.
+   • Departments may set specific in-office days (e.g., Tuesdays and Thursdays).
+
+3. CORE HOURS
+   • Employees must be available online between 10:00 AM and 4:00 PM IST
+     regardless of their WFH location.
+   • Flexible hours outside the core window.
+
+4. EQUIPMENT & CONNECTIVITY
+   • TechCorp provides a one-time WFH setup allowance of INR 15,000.
+   • Employees must maintain a stable internet connection (minimum 50 Mbps).
+   • Company-issued laptops must be used; personal devices are not permitted
+     for accessing production systems.
+
+5. SECURITY
+   • VPN must be active at all times while accessing company resources.
+   • Screen-lock policy: auto-lock after 5 minutes of inactivity.
+   • Confidential meetings should be taken in a private setting.
+
+6. REPORTING & ACCOUNTABILITY
+   • Daily stand-up attendance is mandatory.
+   • End-of-day summary email to the reporting manager.
+
+7. REVOCATION
+   • WFH privileges may be revoked if productivity benchmarks are not met
+     for two consecutive review cycles.
+
+Contact: it-support@techcorp.com | Ext: 3100

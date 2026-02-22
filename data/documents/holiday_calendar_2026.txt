@@ -1,0 +1,37 @@
+TECHCORP — HOLIDAY CALENDAR 2026
+==================================
+
+The following are company-observed paid holidays for the calendar year 2026.
+All offices across India will remain closed on these dates.
+
+  DATE              DAY         HOLIDAY
+  ─────────────────────────────────────────
+  Jan 1, 2026       Thursday    New Year's Day
+  Jan 26, 2026      Monday      Republic Day
+  Mar 10, 2026      Tuesday     Holi
+  Mar 30, 2026      Monday      Id-ul-Fitr *
+  Apr 2, 2026       Thursday    Ram Navami
+  Apr 14, 2026      Tuesday     Dr. Ambedkar Jayanti
+  May 1, 2026       Friday      May Day
+  Jun 6, 2026       Saturday    Id-ul-Adha *
+  Aug 15, 2026      Saturday    Independence Day
+  Aug 22, 2026      Saturday    Janmashtami
+  Oct 2, 2026       Friday      Gandhi Jayanti
+  Oct 20, 2026      Tuesday     Dussehra
+  Nov 9, 2026       Monday      Diwali
+  Nov 10, 2026      Tuesday     Diwali (Day 2)
+  Nov 30, 2026      Monday      Guru Nanak Jayanti
+  Dec 25, 2026      Friday      Christmas
+
+  * Dates are tentative and subject to moon sighting.
+
+RESTRICTED HOLIDAYS (Choose any 2):
+  Pongal, Baisakhi, Onam, Eid-e-Milad, Buddha Purnima, Mahavir Jayanti,
+  Good Friday, Easter Monday, Ganesh Chaturthi, Navratri.
+
+TOTAL PAID HOLIDAYS: 16 (fixed) + 2 (restricted) = 18
+
+Note: If a holiday falls on a weekend, no compensatory off is provided
+unless notified by HR.
+
+Contact: hr-admin@techcorp.com | Ext: 2000

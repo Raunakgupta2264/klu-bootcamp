@@ -1,0 +1,43 @@
+TECHCORP — EXPENSE REIMBURSEMENT POLICY
+=========================================
+
+1. ELIGIBLE EXPENSES
+   • Business travel (flights, trains, taxis, hotels).
+   • Client entertainment and meals during business travel.
+   • Conference and training registration fees.
+   • Office supplies purchased for business use.
+
+2. CLAIM LIMITS (per day, domestic travel)
+   • Metro cities (Bangalore, Mumbai, Delhi, Hyderabad, Chennai, Pune, Kolkata):
+     - Hotel: up to INR 6,000/night.
+     - Meals: up to INR 1,500/day.
+     - Local transport: up to INR 1,000/day.
+   • Non-metro cities:
+     - Hotel: up to INR 4,000/night.
+     - Meals: up to INR 1,000/day.
+     - Local transport: up to INR 700/day.
+
+3. INTERNATIONAL TRAVEL
+   • Per-diem rates as per the destination country (refer to HR portal).
+   • Economy class for flights under 6 hours; premium economy for longer.
+   • Business class requires VP-level approval.
+
+4. SUBMISSION PROCESS
+   • All claims must be submitted within 15 days of incurring the expense.
+   • Original receipts or digital copies must be attached.
+   • Claims are submitted via the TechCorp Expense Portal.
+
+5. APPROVAL WORKFLOW
+   • Claims up to INR 10,000: Manager approval.
+   • Claims INR 10,001 – 50,000: Manager + Finance approval.
+   • Claims above INR 50,000: VP + Finance approval.
+
+6. REIMBURSEMENT TIMELINE
+   • Approved claims are reimbursed within 10 business days.
+   • Reimbursements are credited to the salary account.
+
+7. NON-REIMBURSABLE EXPENSES
+   • Personal phone calls, mini-bar charges, laundry (trips < 3 days),
+     traffic fines, and tips exceeding 15%.
+
+Contact: finance-expense@techcorp.com | Ext: 6000

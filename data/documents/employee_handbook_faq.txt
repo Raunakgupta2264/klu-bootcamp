@@ -1,0 +1,57 @@
+TECHCORP — EMPLOYEE HANDBOOK & FAQ
+====================================
+
+COMPANY OVERVIEW
+   • Founded: 2010 in Bangalore, India.
+   • Industry: Enterprise Software & AI Solutions.
+   • Employees: ~3,500 across 4 offices in India
+     (Bangalore HQ, Hyderabad, Pune, Gurgaon).
+   • CEO: Arjun Mehta.
+   • CTO: Priya Sharma.
+   • Mission: "Empowering businesses through intelligent technology."
+
+FREQUENTLY ASKED QUESTIONS
+
+Q: What are the office timings?
+A: General office hours are 9:00 AM to 6:00 PM, Monday through Friday.
+   Flexible start times between 8:00 AM and 10:30 AM are available with
+   manager approval.
+
+Q: How do I apply for leave?
+A: Log in to the TechCorp HR Portal → My Leave → Apply Leave.
+   Select the leave type, dates, and submit for manager approval.
+
+Q: What is the dress code?
+A: TechCorp follows a smart-casual dress code. Formal attire is expected
+   for client-facing meetings. Fridays are casual dress days.
+
+Q: How do I access the VPN?
+A: Download GlobalProtect VPN from the IT portal. Use your AD credentials
+   and MFA token to connect. Contact IT Help Desk (Ext: 3000) for issues.
+
+Q: Can I work from a co-working space?
+A: Yes, provided you maintain VPN connectivity and comply with the
+   security policy. Inform your manager in advance.
+
+Q: How do I request new software?
+A: Submit a request via the IT Service Desk portal (servicedesk@techcorp.com).
+   Approval typically takes 2–3 business days.
+
+Q: What is the notice period?
+A: The standard notice period is 60 days for all confirmed employees.
+   Early release is at management's discretion and may involve
+   notice-period buyout.
+
+Q: How does the referral program work?
+A: Refer candidates through the TechCorp Careers portal. If the referred
+   candidate is hired and completes 90 days, you receive INR 30,000.
+
+Q: Who do I contact for facilities issues?
+A: Email facilities@techcorp.com or call Ext: 5000 for issues related to
+   workspace, parking, cafeteria, and building access.
+
+Q: How do I update my personal details (address, bank account, etc.)?
+A: Go to TechCorp HR Portal → My Profile → Edit Details. Changes to bank
+   accounts require verification and take 5 business days to process.
+
+Contact: hr-general@techcorp.com | Ext: 2000

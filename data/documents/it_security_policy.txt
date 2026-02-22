@@ -1,0 +1,38 @@
+TECHCORP — IT & INFORMATION SECURITY POLICY
+=============================================
+
+1. PASSWORD POLICY
+   • Minimum 12 characters with upper, lower, digit, and special character.
+   • Passwords must be changed every 90 days.
+   • Multi-Factor Authentication (MFA) is mandatory for all systems.
+
+2. DEVICE MANAGEMENT
+   • All company-issued devices are enrolled in the Mobile Device Management
+     (MDM) system.
+   • Lost or stolen devices must be reported to IT within 1 hour.
+   • Remote wipe will be initiated immediately upon report.
+
+3. DATA CLASSIFICATION
+   • Public, Internal, Confidential, and Restricted.
+   • Restricted data (PII, financials) must be encrypted at rest and in transit.
+
+4. ACCESS CONTROL
+   • Role-Based Access Control (RBAC) is enforced across all systems.
+   • Access reviews are conducted quarterly.
+   • Terminated employees' access is revoked within 4 hours.
+
+5. SOFTWARE INSTALLATION
+   • Only IT-approved software may be installed on company devices.
+   • Requests go through the IT Service Desk (servicedesk@techcorp.com).
+
+6. INCIDENT RESPONSE
+   • Security incidents must be reported to security@techcorp.com immediately.
+   • The Security Operations Center (SOC) operates 24/7.
+   • Mean Time to Respond (MTTR) target: 30 minutes for critical incidents.
+
+7. ACCEPTABLE USE
+   • Streaming services, torrenting, and non-work gaming are prohibited
+     on the company network.
+   • VPN split-tunnelling is disabled on all company devices.
+
+Contact: security@techcorp.com | Ext: 4000
